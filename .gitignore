@@ -1,0 +1,24 @@
+# 忽略指定文件
+*.mgf
+*.mzML
+*.pickle
+*.bin
+*.esi
+*.csv
+*.xlsx
+*.json
+*.pkl
+
+
+# 忽略指定文件夹
+**/identity_search_results/
+**/mzml/
+**/mgf/
+**/mzML/
+**/raw/
+
+# 忽略指定文件夹下的所有文件
+others/
+cosine/
+NPBS_Atlas/
+ALL_compounds_2.4/
